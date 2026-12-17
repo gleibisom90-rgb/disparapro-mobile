@@ -21,7 +21,6 @@
       --text: #e8eef4;
       --muted: #8b9bb0;
       --green: #25d366;
-      --green-dark: #16a34a;
       --gold: #f5b942;
       --gold-bg: rgba(245, 185, 66, 0.14);
       --red: #ef4444;
@@ -36,10 +35,9 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      padding-bottom: 130px;
+      padding-bottom: 120px;
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -62,15 +60,20 @@
     }
 
     .brand-icon {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 10px;
-      background: linear-gradient(135deg, #25d366, #059669);
-      display: grid;
-      place-items: center;
-      font-size: 18px;
+      overflow: hidden;
       flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+      background: #0f1922;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+    }
+
+    .brand-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .brand h1 {
@@ -156,14 +159,12 @@
       border-radius: 6px;
     }
 
-    /* Main Container */
     main {
       max-width: 560px;
       margin: 0 auto;
       padding: 12px 14px 20px;
     }
 
-    /* Banner Retornos */
     .due-banner {
       background: linear-gradient(135deg, rgba(239, 68, 68, 0.16), rgba(245, 185, 66, 0.14));
       border: 1px solid rgba(239, 68, 68, 0.45);
@@ -176,10 +177,6 @@
     }
 
     .due-banner-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
       font-size: 13px;
     }
 
@@ -188,7 +185,6 @@
       gap: 8px;
     }
 
-    /* Cards & Form */
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -234,7 +230,7 @@
 
     textarea {
       resize: vertical;
-      min-height: 88px;
+      min-height: 84px;
     }
 
     .row-2 {
@@ -243,7 +239,6 @@
       gap: 10px;
     }
 
-    /* Buttons */
     .btn {
       width: 100%;
       border: none;
@@ -260,14 +255,12 @@
     }
 
     .btn:active { transform: scale(0.98); }
-    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
     .btn-green { background: var(--green); color: #052010; }
     .btn-gold { background: var(--gold); color: #1b1300; }
     .btn-dark { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
     .btn-red { background: var(--red-bg); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.35); }
     .btn-sm { padding: 7px 10px; font-size: 12px; width: auto; border-radius: 9px; }
 
-    /* Pills */
     .pills {
       display: flex;
       gap: 6px;
@@ -306,7 +299,6 @@
       flex-shrink: 0;
     }
 
-    /* Dynamic Tag Badge */
     .tag {
       display: inline-flex;
       align-items: center;
@@ -328,7 +320,6 @@
       letter-spacing: 0.3px;
     }
 
-    /* Client Card */
     .client-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -386,7 +377,6 @@
       margin-top: 10px;
     }
 
-    /* Tag Manager Item */
     .tag-editor-item {
       background: #0d141b;
       border: 1px solid var(--border);
@@ -424,44 +414,6 @@
       transform: scale(1.12);
     }
 
-    /* Queue */
-    .queue-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px;
-      border: 1px solid var(--border);
-      border-radius: 11px;
-      margin-bottom: 8px;
-      background: #0d141b;
-      cursor: pointer;
-    }
-
-    .queue-item input[type="checkbox"] {
-      width: 19px;
-      height: 19px;
-      accent-color: var(--green);
-      flex-shrink: 0;
-    }
-
-    .progress-wrap {
-      width: 100%;
-      height: 10px;
-      background: #0d141b;
-      border-radius: 999px;
-      overflow: hidden;
-      margin: 10px 0;
-      border: 1px solid var(--border);
-    }
-
-    .progress-bar {
-      height: 100%;
-      background: linear-gradient(90deg, var(--green), #34d399);
-      width: 0%;
-      transition: width 0.3s linear;
-    }
-
-    /* Ad Banner + Bottom Nav */
     .bottom-fixed {
       position: fixed;
       left: 0;
@@ -498,7 +450,7 @@
 
     nav.tabs {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       max-width: 560px;
       margin: 0 auto;
     }
@@ -507,8 +459,8 @@
       background: none;
       border: none;
       color: var(--muted);
-      padding: 9px 4px 11px;
-      font-size: 11px;
+      padding: 10px 4px 12px;
+      font-size: 11.5px;
       font-weight: 600;
       display: flex;
       flex-direction: column;
@@ -520,11 +472,9 @@
     nav.tabs button span.ico { font-size: 18px; }
     nav.tabs button.active { color: var(--green); }
 
-    /* Views */
     .view { display: none; }
     .view.active { display: block; }
 
-    /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -642,7 +592,9 @@
 
   <header>
     <div class="brand">
-      <div class="brand-icon">✈️</div>
+      <div class="brand-icon">
+        <img src="./icon-192.png" alt="DisparaPro" />
+      </div>
       <div>
         <h1>DisparaPro</h1>
         <small>Mobile • CRM &amp; Contato Rápido</small>
@@ -663,18 +615,15 @@
   <div id="toast" class="toast"></div>
 
   <main>
-    <!-- Banner Automático de Retornos (PRO) -->
     <div id="dueBanner" class="due-banner hidden">
-      <div class="due-banner-top">
-        <div id="dueBannerText"></div>
-      </div>
+      <div class="due-banner-top" id="dueBannerText"></div>
       <div class="due-banner-actions">
-        <button class="btn btn-gold btn-sm" onclick="openReturnsModal()">Ver todos os retornos</button>
+        <button class="btn btn-gold btn-sm" onclick="openReturnsModal()">Ver retornos</button>
         <button class="btn btn-dark btn-sm" onclick="dismissBanner()">Fechar</button>
       </div>
     </div>
 
-    <!-- ABA 1: DISPARO RÁPIDO -->
+    <!-- ABA 1: CHAMAR (DIRETO E LIMPO) -->
     <section id="view-rapido" class="view active">
       <div class="card">
         <div class="card-title">
@@ -686,37 +635,20 @@
         <label for="quickName">Nome do cliente (opcional)</label>
         <input id="quickName" type="text" placeholder="Ex: Carlos Silva" />
 
-        <label>Modelos rápidos (toque para preencher)</label>
-        <div class="pills" style="margin-bottom:8px;">
-          <button class="pill" onclick="useTemplate(0)">Modelo 1</button>
-          <button class="pill" onclick="useTemplate(1)">Modelo 2</button>
-          <button class="pill" onclick="useTemplate(2)">Modelo 3</button>
-        </div>
+        <label for="quickTag">Etiqueta inicial no CRM</label>
+        <select id="quickTag"></select>
 
-        <label for="quickMsg">Mensagem (use {saudacao} e {nome})</label>
-        <textarea id="quickMsg"></textarea>
+        <label for="quickMsg">Mensagem (opcional)</label>
+        <textarea id="quickMsg" placeholder="Digite sua mensagem ou deixe em branco para só abrir a conversa..."></textarea>
 
         <label style="display:flex;align-items:center;gap:8px;color:var(--text);cursor:pointer;margin:12px 0;">
           <input id="quickSaveCrm" type="checkbox" checked style="width:18px;height:18px;accent-color:var(--green);" />
-          Salvar automaticamente no Mini-CRM
+          Salvar contato automaticamente no CRM
         </label>
 
         <button class="btn btn-green" onclick="sendQuick()">
           📲 Abrir no WhatsApp
         </button>
-      </div>
-
-      <div class="card">
-        <div class="card-title">
-          <span>✏️ Editar meus 3 modelos prontos</span>
-        </div>
-        <label for="tpl0">Modelo 1</label>
-        <textarea id="tpl0" style="min-height:64px;"></textarea>
-        <label for="tpl1">Modelo 2</label>
-        <textarea id="tpl1" style="min-height:64px;"></textarea>
-        <label for="tpl2">Modelo 3</label>
-        <textarea id="tpl2" style="min-height:64px;"></textarea>
-        <button class="btn btn-dark" style="margin-top:10px;" onclick="saveTemplates()">💾 Salvar modelos</button>
       </div>
     </section>
 
@@ -737,100 +669,14 @@
       <div id="crmList"></div>
     </section>
 
-    <!-- ABA 3: FILA DE DISPARO -->
-    <section id="view-fila" class="view">
-      <div class="card">
-        <div class="card-title">
-          <span>🚀 Fila de Disparo Assistido</span>
-          <span id="queueLimitBadge" class="muted-sm">Limite: 30</span>
-        </div>
-
-        <label for="queueMsg">Mensagem da campanha (use {saudacao} e {nome})</label>
-        <textarea id="queueMsg"></textarea>
-
-        <div class="row-2">
-          <div>
-            <label for="delayMin">Tempo mín. (seg)</label>
-            <input id="delayMin" type="number" min="5" value="15" />
-          </div>
-          <div>
-            <label for="delayMax">Tempo máx. (seg)</label>
-            <input id="delayMax" type="number" min="5" value="40" />
-          </div>
-        </div>
-
-        <label style="margin-top:12px;">Filtrar contatos por etiqueta</label>
-        <select id="queueTagFilter" onchange="renderQueueSelection()"></select>
-
-        <div style="display:flex;justify-content:space-between;align-items:center;margin:10px 0 6px;">
-          <span class="muted-sm">Selecionados: <strong id="selectedCount" style="color:var(--green);">0</strong></span>
-          <div style="display:flex;gap:6px;">
-            <button class="btn btn-dark btn-sm" onclick="selectMaxAllowed()">Marcar até o limite</button>
-            <button class="btn btn-dark btn-sm" onclick="clearQueueSelection()">Limpar</button>
-          </div>
-        </div>
-
-        <div id="queueContactsList" style="max-height:240px;overflow-y:auto;margin-bottom:10px;"></div>
-
-        <button class="btn btn-green" onclick="startQueue()">▶️ Iniciar Fila</button>
-      </div>
-
-      <!-- Painel da Fila Ativa -->
-      <div id="activeQueueCard" class="card hidden">
-        <div class="card-title">
-          <span>⏱️ Disparo em andamento</span>
-          <span id="queueStepText" class="muted-sm">1 / 5</span>
-        </div>
-        <div id="queueCurrentInfo" style="font-size:15px;font-weight:700;margin-bottom:4px;"></div>
-        <div id="queueCurrentPhone" class="muted-sm" style="margin-bottom:10px;"></div>
-
-        <div id="timerBox" class="hidden" style="margin-bottom:10px;">
-          <div style="display:flex;justify-content:space-between;font-size:12.5px;">
-            <span>Aguardando temporizador anti-bloqueio...</span>
-            <strong id="timerSeconds" style="color:var(--gold);">0s</strong>
-          </div>
-          <div class="progress-wrap"><div id="timerBar" class="progress-bar"></div></div>
-          <button class="btn btn-dark btn-sm" onclick="skipTimer()">⚡ Liberar agora</button>
-        </div>
-
-        <div style="display:grid;gap:8px;">
-          <button id="btnOpenWaQueue" class="btn btn-green" onclick="openCurrentInWa()">📲 Abrir no WhatsApp</button>
-          <button id="btnNextQueue" class="btn btn-dark" onclick="markSentAndNext()">✅ Já enviei, ir para o próximo</button>
-          <button class="btn btn-red" onclick="stopQueue()">⏹️ Encerrar fila</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABA 4: PLANILHA & BACKUP -->
+    <!-- ABA 3: PLANILHA & BACKUP -->
     <section id="view-planilha" class="view">
-      <div class="card">
-        <div class="card-title">
-          <span>📥 Importar Planilha para a Fila</span>
-          <span class="pro-badge">PRO</span>
-        </div>
-        <p class="muted-sm" style="margin-top:0;">Suba um arquivo <strong>.xlsx</strong> ou <strong>.csv</strong> (colunas <code>Nome</code> e <code>Telefone</code>) para importar clientes e disparar até 30 na fila.</p>
-
-        <div id="importUnlocked" class="hidden">
-          <input id="excelImportInput" type="file" accept=".xlsx,.xls,.csv" onchange="handleImportExcel(event)" />
-          <label style="display:flex;align-items:center;gap:8px;color:var(--text);cursor:pointer;margin-top:10px;">
-            <input id="importSendToQueue" type="checkbox" checked style="width:18px;height:18px;accent-color:var(--green);" />
-            Já selecionar os primeiros 30 contatos na Fila
-          </label>
-        </div>
-
-        <div id="importLocked" class="locked-box">
-          <div style="font-weight:700;margin-bottom:4px;">Recurso exclusivo do Plano Pro</div>
-          <div class="muted-sm" style="margin-bottom:10px;">Importe planilhas Excel/CSV direto no celular e dispare para até 30 contatos.</div>
-          <button class="btn btn-gold btn-sm" onclick="openProModal('Importar planilhas Excel/CSV')">Desbloquear Pro • R$ 24,90/mês</button>
-        </div>
-      </div>
-
       <div class="card">
         <div class="card-title">
           <span>📤 Exportar Excel para DisparaPro PC</span>
           <span class="pro-badge">PRO</span>
         </div>
-        <p class="muted-sm" style="margin-top:0;">Gera a planilha <strong>.xlsx</strong> já com as colunas <code>Nome</code> e <code>Telefone</code> (com <code>55</code>) prontas para o DisparaPro do computador. Etiquetas marcadas como <em>bloqueadas</em> ficam de fora.</p>
+        <p class="muted-sm" style="margin-top:0;">Gera a planilha <strong>.xlsx</strong> já com as colunas <code>Nome</code> e <code>Telefone</code> (com <code>55</code>) prontas para usar no DisparaPro do computador. Etiquetas marcadas como <em>Não exportar</em> ficam de fora.</p>
 
         <label for="exportTagFilter">Filtrar por etiqueta</label>
         <select id="exportTagFilter"></select>
@@ -840,8 +686,8 @@
         </div>
 
         <div id="exportLocked" class="locked-box">
-          <div style="font-weight:700;margin-bottom:4px;">Exportação Excel bloqueada no Grátis</div>
-          <div class="muted-sm" style="margin-bottom:10px;">Exporte sua lista filtrada por etiqueta pronta para campanhas maiores no PC.</div>
+          <div style="font-weight:700;margin-bottom:4px;">Exportação Excel exclusiva do Plano Pro</div>
+          <div class="muted-sm" style="margin-bottom:10px;">Exporte seus leads filtrados por etiqueta prontos para campanhas no PC.</div>
           <button class="btn btn-gold btn-sm" onclick="openProModal('Exportar planilha Excel para o PC')">Assinar Pro • R$ 24,90/mês</button>
         </div>
       </div>
@@ -862,16 +708,14 @@
     </section>
   </main>
 
-  <!-- Rodapé Fixo: Anúncio (só no modo Grátis) + Abas -->
   <div class="bottom-fixed">
     <div id="adBanner" class="ad-banner hidden">
-      <div><span class="ad-tag">ANÚNCIO</span>Remova anúncios e libere 30 contatos + Excel</div>
+      <div><span class="ad-tag">ANÚNCIO</span>Remova anúncios e libere Excel + Alertas</div>
       <button class="btn btn-gold btn-sm" onclick="openProModal('Remover anúncios')">Pro R$ 24,90</button>
     </div>
     <nav class="tabs">
-      <button class="active" data-tab="rapido" onclick="switchTab('rapido')"><span class="ico">⚡</span>Rápido</button>
+      <button class="active" data-tab="rapido" onclick="switchTab('rapido')"><span class="ico">⚡</span>Chamar</button>
       <button data-tab="crm" onclick="switchTab('crm')"><span class="ico">👥</span>Clientes</button>
-      <button data-tab="fila" onclick="switchTab('fila')"><span class="ico">🚀</span>Fila</button>
       <button data-tab="planilha" onclick="switchTab('planilha')"><span class="ico">📊</span>Planilha</button>
     </nav>
   </div>
@@ -904,7 +748,7 @@
         </div>
       </div>
 
-      <label for="cNote">Anotação rápida</label>
+      <label for="cNote">Anotação da conversa (o que resolveu / pendente)</label>
       <textarea id="cNote" style="min-height:70px;" placeholder="Ex: Pediu cotação, chamar terça às 9h..."></textarea>
 
       <div style="display:grid;gap:8px;margin-top:14px;">
@@ -921,21 +765,19 @@
         <h2>🏷️ Minhas Etiquetas (CRM)</h2>
         <button class="close-x" onclick="closeModal('tagsModal')">✕</button>
       </div>
-      <p class="muted-sm" style="margin-top:0;">Personalize os nomes e cores conforme o seu negócio. Etiquetas marcadas como <strong>Não disparar</strong> ficam de fora da Fila e do Excel.</p>
+      <p class="muted-sm" style="margin-top:0;">Personalize os nomes e cores conforme o seu negócio. Etiquetas marcadas como <strong>Não exportar</strong> ficam de fora da planilha do PC.</p>
 
-      <!-- Criar nova etiqueta -->
       <div class="tag-editor-item" style="border-color: rgba(37, 211, 102, 0.4);">
         <div style="font-size:12.5px;font-weight:700;color:var(--green);">+ Criar nova etiqueta</div>
         <input id="newTagName" type="text" placeholder="Ex: Cotação Enviada, Vistoria Pendente..." />
         <div id="newTagColors" class="color-swatches"></div>
         <label style="display:flex;align-items:center;gap:8px;color:var(--text);margin:4px 0;cursor:pointer;">
           <input id="newTagBlock" type="checkbox" style="width:16px;height:16px;accent-color:var(--red);" />
-          Não disparar (bloquear na Fila e na Planilha)
+          Não exportar na planilha do PC
         </label>
         <button class="btn btn-green btn-sm" onclick="addNewTag()">+ Adicionar Etiqueta</button>
       </div>
 
-      <!-- Lista de etiquetas existentes -->
       <div id="tagsEditorList" style="margin-top:12px;"></div>
 
       <button class="btn btn-dark" style="margin-top:10px;" onclick="resetDefaultTags()">↺ Restaurar etiquetas padrão</button>
@@ -967,9 +809,7 @@
       </div>
       <ul class="pro-list">
         <li>✅ <strong>Zero propagandas</strong> no aplicativo</li>
-        <li>✅ <strong>Até 30 contatos</strong> por fila (no Grátis são 5)</li>
-        <li>✅ <strong>Importar planilha Excel/CSV</strong> direto para a fila</li>
-        <li>✅ <strong>Exportar Excel (.xlsx)</strong> pronto para o DisparaPro PC</li>
+        <li>✅ <strong>Exportar Excel (.xlsx)</strong> filtrado por etiqueta para o DisparaPro PC</li>
         <li>✅ <strong>Sino de notificações e alertas</strong> de retorno por horário</li>
       </ul>
       <button class="btn btn-gold" onclick="activateProDemo()">⭐ Ativar Plano Pro (Modo Teste)</button>
@@ -978,15 +818,8 @@
 
   <script>
     const COLOR_PALETTE = [
-      '#38bdf8', // Azul claro
-      '#a78bfa', // Roxo
-      '#fb923c', // Laranja
-      '#f5b942', // Dourado
-      '#94a3b8', // Cinza
-      '#25d366', // Verde
-      '#ef4444', // Vermelho
-      '#f472b6', // Rosa
-      '#2dd4bf'  // Turquesa
+      '#38bdf8', '#a78bfa', '#fb923c', '#f5b942', '#94a3b8',
+      '#25d366', '#ef4444', '#f472b6', '#2dd4bf'
     ];
 
     const DEFAULT_TAGS = [
@@ -995,38 +828,18 @@
       { id: 'negociacao', label: 'Em negociação', color: '#fb923c', blockSend: false },
       { id: 'propicio', label: 'Propício a fechar', color: '#f5b942', blockSend: false },
       { id: 'parou', label: 'Parou de responder', color: '#94a3b8', blockSend: false },
-      { id: 'cliente', label: 'Cliente', color: '#25d366', blockSend: false },
+      { id: 'cliente', label: 'Fechado / Cliente', color: '#25d366', blockSend: false },
       { id: 'naochamar', label: 'Não chamar', color: '#ef4444', blockSend: true }
     ];
 
-    const SAUDACOES = ['Olá', 'Oi', 'Tudo bem', 'Opa'];
-
-    const DEFAULT_TEMPLATES = [
-      '{saudacao}, {nome}! Tudo bem? Passando para te enviar aquela informação que combinamos.',
-      '{saudacao}, {nome}! Lembrei de você hoje — posso te passar uma condição especial rápida?',
-      '{saudacao}, {nome}! Conseguiu dar uma olhada na proposta? Qualquer dúvida estou por aqui.'
-    ];
-
     let state = {
-      isPro: true, // Versão completa liberada por padrão para o seu uso e testes
+      isPro: true,
       tags: JSON.parse(JSON.stringify(DEFAULT_TAGS)),
       clients: [],
-      templates: [...DEFAULT_TEMPLATES],
       activeFilter: 'todos',
-      selectedQueueIds: [],
       bannerDismissed: false,
       notifiedIds: {},
       newTagColor: COLOR_PALETTE[0]
-    };
-
-    let queueRuntime = {
-      active: false,
-      list: [],
-      index: 0,
-      waiting: false,
-      timerId: null,
-      remaining: 0,
-      totalWait: 1
     };
 
     function todayISO() {
@@ -1047,30 +860,21 @@
     function cleanPhone(raw) {
       let digits = String(raw || '').replace(/\D/g, '');
       if (!digits) return '';
-      if (digits.length === 10 || digits.length === 11) {
-        digits = '55' + digits;
-      }
+      if (digits.length === 10 || digits.length === 11) digits = '55' + digits;
       return digits;
     }
 
     function formatPhoneDisplay(digits) {
       const d = cleanPhone(digits);
-      if (d.length === 13 && d.startsWith('55')) {
-        return `+55 (${d.slice(2,4)}) ${d.slice(4,9)}-${d.slice(9)}`;
-      }
-      if (d.length === 12 && d.startsWith('55')) {
-        return `+55 (${d.slice(2,4)}) ${d.slice(4,8)}-${d.slice(8)}`;
-      }
+      if (d.length === 13 && d.startsWith('55')) return `+55 (${d.slice(2,4)}) ${d.slice(4,9)}-${d.slice(9)}`;
+      if (d.length === 12 && d.startsWith('55')) return `+55 (${d.slice(2,4)}) ${d.slice(4,8)}-${d.slice(8)}`;
       return d;
     }
 
     function hexToRgba(hex, alpha) {
       const h = (hex || '#38bdf8').replace('#', '');
       const bigint = parseInt(h.length === 3 ? h.split('').map(x => x + x).join('') : h, 16);
-      const r = (bigint >> 16) & 255;
-      const g = (bigint >> 8) & 255;
-      const b = bigint & 255;
-      return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+      return `rgba(${(bigint >> 16) & 255}, ${(bigint >> 8) & 255}, ${bigint & 255}, ${alpha})`;
     }
 
     function getTagObj(id) {
@@ -1084,9 +888,7 @@
 
     function renderTagBadgeHtml(tagId) {
       const t = getTagObj(tagId);
-      const bg = hexToRgba(t.color, 0.16);
-      const bd = hexToRgba(t.color, 0.38);
-      return `<span class="tag" style="background:${bg};color:${t.color};border-color:${bd};">${escapeHtml(t.label)}</span>`;
+      return `<span class="tag" style="background:${hexToRgba(t.color, 0.16)};color:${t.color};border-color:${hexToRgba(t.color, 0.38)};">${escapeHtml(t.label)}</span>`;
     }
 
     function showToast(msg) {
@@ -1116,8 +918,7 @@
       localStorage.setItem('disparapro_mobile_v3', JSON.stringify({
         isPro: state.isPro,
         tags: state.tags,
-        clients: state.clients,
-        templates: state.templates
+        clients: state.clients
       }));
     }
 
@@ -1129,92 +930,38 @@
           state.isPro = parsed.isPro !== undefined ? !!parsed.isPro : true;
           state.tags = Array.isArray(parsed.tags) && parsed.tags.length ? parsed.tags : JSON.parse(JSON.stringify(DEFAULT_TAGS));
           state.clients = Array.isArray(parsed.clients) ? parsed.clients : [];
-          state.templates = Array.isArray(parsed.templates) && parsed.templates.length === 3
-            ? parsed.templates : [...DEFAULT_TEMPLATES];
           return;
         } catch (e) {}
       }
-      // Contatos de exemplo no primeiro acesso
       const t = todayISO();
       state.isPro = true;
       state.tags = JSON.parse(JSON.stringify(DEFAULT_TAGS));
       state.clients = [
-        {
-          id: 'ex1',
-          name: 'Marcos Oliveira',
-          phone: '5534999991111',
-          tag: 'propicio',
-          note: 'Pediu cotação e quer fechar hoje.',
-          returnDate: t,
-          returnTime: '09:00',
-          lastContact: t
-        },
-        {
-          id: 'ex2',
-          name: 'Fernanda Souza',
-          phone: '5534999992222',
-          tag: 'negociacao',
-          note: 'Ficou de confirmar o melhor horário.',
-          returnDate: t,
-          returnTime: addMinutesHM(15),
-          lastContact: t
-        },
-        {
-          id: 'ex3',
-          name: 'Ricardo Lima',
-          phone: '5534999993333',
-          tag: 'parou',
-          note: 'Visualizou a proposta e não respondeu.',
-          returnDate: '',
-          returnTime: '',
-          lastContact: t
-        }
+        { id: 'ex1', name: 'Marcos Oliveira', phone: '5534999991111', tag: 'propicio', note: 'Pediu cotação e quer fechar hoje.', returnDate: t, returnTime: '09:00', lastContact: t },
+        { id: 'ex2', name: 'Fernanda Souza', phone: '5534999992222', tag: 'negociacao', note: 'Ficou de confirmar o melhor horário.', returnDate: t, returnTime: addMinutesHM(15), lastContact: t },
+        { id: 'ex3', name: 'Ricardo Lima', phone: '5534999993333', tag: 'parou', note: 'Visualizou a proposta e não respondeu.', returnDate: '', returnTime: '', lastContact: t }
       ];
       saveState();
     }
 
-    function buildMessage(template, name) {
-      const saud = SAUDACOES[Math.floor(Math.random() * SAUDACOES.length)];
-      const firstName = (name || '').trim().split(' ')[0] || 'tudo bem';
-      return (template || '')
-        .replace(/\{saudacao\}/gi, saud)
-        .replace(/\{nome\}/gi, firstName);
-    }
-
     function openWhatsApp(phone, text) {
       const clean = cleanPhone(phone);
-      if (!clean) {
-        showToast('Digite um número de WhatsApp válido.');
-        return false;
-      }
-      const url = `https://wa.me/${clean}?text=${encodeURIComponent(text || '')}`;
+      if (!clean) { showToast('Digite um número de WhatsApp válido.'); return false; }
+      const url = text && text.trim()
+        ? `https://wa.me/${clean}?text=${encodeURIComponent(text.trim())}`
+        : `https://wa.me/${clean}`;
       window.open(url, '_blank');
       return true;
-    }
-
-    // --- Plan & UI Sync ---
-    function getQueueLimit() {
-      return state.isPro ? 30 : 5;
     }
 
     function syncPlanUI() {
       const btn = document.getElementById('btnTogglePlan');
       btn.textContent = state.isPro ? '⭐ Plano: PRO' : 'Plano: GRÁTIS';
       btn.classList.toggle('pro', state.isPro);
-
       document.getElementById('adBanner').classList.toggle('hidden', state.isPro);
-      document.getElementById('importUnlocked').classList.toggle('hidden', !state.isPro);
-      document.getElementById('importLocked').classList.toggle('hidden', state.isPro);
       document.getElementById('exportUnlocked').classList.toggle('hidden', !state.isPro);
       document.getElementById('exportLocked').classList.toggle('hidden', state.isPro);
-      document.getElementById('queueLimitBadge').textContent = `Limite: ${getQueueLimit()} contatos`;
-
-      if (!state.isPro && state.selectedQueueIds.length > 5) {
-        state.selectedQueueIds = state.selectedQueueIds.slice(0, 5);
-      }
-
       updateReturnsIndicators();
-      renderQueueSelection();
     }
 
     function togglePlanMode() {
@@ -1222,7 +969,7 @@
       state.bannerDismissed = false;
       saveState();
       syncPlanUI();
-      showToast(state.isPro ? 'Modo PRO completo ativado!' : 'Modo GRÁTIS ativado (para testar limites).');
+      showToast(state.isPro ? 'Modo PRO completo ativado!' : 'Modo GRÁTIS ativado.');
     }
 
     function openProModal(reason) {
@@ -1238,45 +985,23 @@
       saveState();
       closeModal('proModal');
       syncPlanUI();
-      showToast('⭐ Plano Pro completo ativado!');
+      showToast('⭐ Plano Pro ativado!');
     }
 
-    // --- Tabs ---
     function switchTab(tab) {
       document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
       document.getElementById('view-' + tab).classList.add('active');
-      document.querySelectorAll('nav.tabs button').forEach(b => {
-        b.classList.toggle('active', b.dataset.tab === tab);
-      });
+      document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
       if (tab === 'crm') { renderFilterPills(); renderClients(); }
-      if (tab === 'fila') { populateSelects(); renderQueueSelection(); }
-      if (tab === 'planilha') { populateSelects(); }
-    }
-
-    // --- Quick Send ---
-    function useTemplate(idx) {
-      document.getElementById('quickMsg').value = state.templates[idx] || '';
-    }
-
-    function saveTemplates() {
-      state.templates = [
-        document.getElementById('tpl0').value.trim() || DEFAULT_TEMPLATES[0],
-        document.getElementById('tpl1').value.trim() || DEFAULT_TEMPLATES[1],
-        document.getElementById('tpl2').value.trim() || DEFAULT_TEMPLATES[2]
-      ];
-      saveState();
-      showToast('Modelos salvos!');
+      if (tab === 'planilha' || tab === 'rapido') { populateSelects(); }
     }
 
     function sendQuick() {
       const phone = cleanPhone(document.getElementById('quickPhone').value);
       const name = document.getElementById('quickName').value.trim() || 'Cliente';
-      const rawMsg = document.getElementById('quickMsg').value;
-      if (!phone) {
-        showToast('Informe o número com DDD.');
-        return;
-      }
-      const msg = buildMessage(rawMsg, name);
+      const tag = document.getElementById('quickTag').value || (state.tags[0]?.id || 'novo');
+      const msg = document.getElementById('quickMsg').value;
+      if (!phone) { showToast('Informe o número com DDD.'); return; }
 
       if (document.getElementById('quickSaveCrm').checked) {
         const existing = state.clients.find(c => cleanPhone(c.phone) === phone);
@@ -1285,14 +1010,8 @@
           if (name !== 'Cliente' && existing.name === 'Cliente') existing.name = name;
         } else {
           state.clients.unshift({
-            id: 'c_' + Date.now(),
-            name,
-            phone,
-            tag: state.tags[0]?.id || 'novo',
-            note: '',
-            returnDate: '',
-            returnTime: '',
-            lastContact: todayISO()
+            id: 'c_' + Date.now(), name, phone, tag,
+            note: '', returnDate: '', returnTime: '', lastContact: todayISO()
           });
         }
         saveState();
@@ -1301,7 +1020,6 @@
       openWhatsApp(phone, msg);
     }
 
-    // --- Editable Tags Manager ---
     function openTagsModal() {
       renderNewTagColors();
       renderTagsEditorList();
@@ -1309,27 +1027,19 @@
     }
 
     function renderNewTagColors() {
-      const wrap = document.getElementById('newTagColors');
-      wrap.innerHTML = COLOR_PALETTE.map(c => `
-        <button type="button" class="swatch ${state.newTagColor === c ? 'selected' : ''}" style="background:${c};" onclick="pickNewTagColor('${c}')"></button>
-      `).join('');
+      document.getElementById('newTagColors').innerHTML = COLOR_PALETTE.map(c =>
+        `<button type="button" class="swatch ${state.newTagColor === c ? 'selected' : ''}" style="background:${c};" onclick="pickNewTagColor('${c}')"></button>`
+      ).join('');
     }
 
-    function pickNewTagColor(color) {
-      state.newTagColor = color;
-      renderNewTagColors();
-    }
+    function pickNewTagColor(color) { state.newTagColor = color; renderNewTagColors(); }
 
     function addNewTag() {
       const input = document.getElementById('newTagName');
       const label = input.value.trim();
-      if (!label) {
-        showToast('Digite um nome para a etiqueta.');
-        return;
-      }
+      if (!label) { showToast('Digite um nome para a etiqueta.'); return; }
       const blockSend = document.getElementById('newTagBlock').checked;
-      const id = 'tag_' + Date.now() + '_' + Math.random().toString(36).slice(2, 5);
-      state.tags.push({ id, label, color: state.newTagColor, blockSend });
+      state.tags.push({ id: 'tag_' + Date.now() + '_' + Math.random().toString(36).slice(2, 5), label, color: state.newTagColor, blockSend });
       input.value = '';
       document.getElementById('newTagBlock').checked = false;
       saveState();
@@ -1339,8 +1049,7 @@
     }
 
     function renderTagsEditorList() {
-      const box = document.getElementById('tagsEditorList');
-      box.innerHTML = state.tags.map((t, idx) => `
+      document.getElementById('tagsEditorList').innerHTML = state.tags.map(t => `
         <div class="tag-editor-item">
           <div class="tag-editor-top">
             <span class="dot" style="background:${t.color};width:14px;height:14px;"></span>
@@ -1348,13 +1057,11 @@
             <button class="btn btn-red btn-sm" onclick="deleteTag('${t.id}')" title="Excluir etiqueta">🗑️</button>
           </div>
           <div class="color-swatches">
-            ${COLOR_PALETTE.map(c => `
-              <button type="button" class="swatch ${t.color === c ? 'selected' : ''}" style="background:${c};width:20px;height:20px;" onclick="changeTagColor('${t.id}', '${c}')"></button>
-            `).join('')}
+            ${COLOR_PALETTE.map(c => `<button type="button" class="swatch ${t.color === c ? 'selected' : ''}" style="background:${c};width:20px;height:20px;" onclick="changeTagColor('${t.id}', '${c}')"></button>`).join('')}
           </div>
           <label style="display:flex;align-items:center;gap:8px;color:var(--muted);margin:2px 0 0;font-size:11.5px;cursor:pointer;">
             <input type="checkbox" ${t.blockSend ? 'checked' : ''} onchange="toggleTagBlock('${t.id}', this.checked)" style="width:15px;height:15px;accent-color:var(--red);" />
-            Não disparar (oculta da Fila e do Excel)
+            Não exportar na planilha do PC
           </label>
         </div>
       `).join('');
@@ -1386,18 +1093,13 @@
       t.blockSend = !!blocked;
       saveState();
       refreshAllTagViews();
-      showToast(blocked ? `"${t.label}" agora fica fora dos disparos.` : `"${t.label}" liberada para disparos.`);
+      showToast(blocked ? `"${t.label}" ficará fora da planilha.` : `"${t.label}" liberada na planilha.`);
     }
 
     function deleteTag(id) {
-      if (state.tags.length <= 1) {
-        showToast('Mantenha pelo menos 1 etiqueta no CRM.');
-        return;
-      }
+      if (state.tags.length <= 1) { showToast('Mantenha pelo menos 1 etiqueta no CRM.'); return; }
       const fallback = state.tags.find(t => t.id !== id);
-      state.clients.forEach(c => {
-        if (c.tag === id) c.tag = fallback.id;
-      });
+      state.clients.forEach(c => { if (c.tag === id) c.tag = fallback.id; });
       state.tags = state.tags.filter(t => t.id !== id);
       if (state.activeFilter === id) state.activeFilter = 'todos';
       saveState();
@@ -1419,45 +1121,35 @@
       populateSelects();
       renderFilterPills();
       renderClients();
-      renderQueueSelection();
       updateReturnsIndicators();
     }
 
-    // --- CRM & Returns ---
     function getReturnStatus(client) {
       if (!client.returnDate) return 'none';
       const today = todayISO();
       const now = nowHM();
       const time = client.returnTime || '23:59';
       if (client.returnDate < today) return 'overdue';
-      if (client.returnDate === today) {
-        return time <= now ? 'overdue' : 'today';
-      }
+      if (client.returnDate === today) return time <= now ? 'overdue' : 'today';
       return 'future';
     }
 
     function getDueClients() {
       return state.clients
         .filter(c => !isClientBlocked(c) && (getReturnStatus(c) === 'overdue' || getReturnStatus(c) === 'today'))
-        .sort((a, b) => {
-          const da = `${a.returnDate} ${a.returnTime || '23:59'}`;
-          const db = `${b.returnDate} ${b.returnTime || '23:59'}`;
-          return da.localeCompare(db);
-        });
+        .sort((a, b) => `${a.returnDate} ${a.returnTime || '23:59'}`.localeCompare(`${b.returnDate} ${b.returnTime || '23:59'}`));
     }
 
     function updateReturnsIndicators() {
       const badge = document.getElementById('bellBadge');
       const lock = document.getElementById('bellLock');
       const banner = document.getElementById('dueBanner');
-
       if (!state.isPro) {
         badge.classList.add('hidden');
         lock.classList.remove('hidden');
         banner.classList.add('hidden');
         return;
       }
-
       lock.classList.add('hidden');
       const due = getDueClients();
       if (due.length > 0) {
@@ -1479,16 +1171,10 @@
       }
     }
 
-    function dismissBanner() {
-      state.bannerDismissed = true;
-      document.getElementById('dueBanner').classList.add('hidden');
-    }
+    function dismissBanner() { state.bannerDismissed = true; document.getElementById('dueBanner').classList.add('hidden'); }
 
     function openReturnsModal() {
-      if (!state.isPro) {
-        openProModal('Sino e alertas de retorno por horário');
-        return;
-      }
+      if (!state.isPro) { openProModal('Sino e alertas de retorno por horário'); return; }
       const due = getDueClients();
       const box = document.getElementById('returnsModalList');
       if (!due.length) {
@@ -1499,10 +1185,7 @@
           return `
             <div class="client-card ${st === 'overdue' ? 'overdue' : ''}">
               <div class="client-head">
-                <div>
-                  <div class="client-name">${escapeHtml(c.name)}</div>
-                  <div class="client-phone">${formatPhoneDisplay(c.phone)}</div>
-                </div>
+                <div><div class="client-name">${escapeHtml(c.name)}</div><div class="client-phone">${formatPhoneDisplay(c.phone)}</div></div>
                 ${renderTagBadgeHtml(c.tag)}
               </div>
               <div class="client-return ${st === 'overdue' ? 'late' : 'today'}">
@@ -1523,13 +1206,8 @@
     function completeReturn(id) {
       const c = state.clients.find(x => x.id === id);
       if (!c) return;
-      c.returnDate = '';
-      c.returnTime = '';
-      c.lastContact = todayISO();
-      saveState();
-      updateReturnsIndicators();
-      openReturnsModal();
-      renderClients();
+      c.returnDate = ''; c.returnTime = ''; c.lastContact = todayISO();
+      saveState(); updateReturnsIndicators(); openReturnsModal(); renderClients();
       showToast('Retorno marcado como concluído!');
     }
 
@@ -1540,70 +1218,40 @@
     }
 
     function escapeHtml(str) {
-      return String(str || '').replace(/[&<>"']/g, s => ({
-        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-      }[s]));
+      return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
     }
 
     function renderFilterPills() {
-      const wrap = document.getElementById('crmFilters');
-      const items = [
+      document.getElementById('crmFilters').innerHTML = [
         `<button class="pill ${state.activeFilter === 'todos' ? 'active' : ''}" onclick="setFilter('todos')">Todos</button>`,
-        ...state.tags.map(t => `
-          <button class="pill ${state.activeFilter === t.id ? 'active' : ''}" onclick="setFilter('${t.id}')">
-            <span class="dot" style="background:${t.color};"></span>${escapeHtml(t.label)}
-          </button>
-        `)
-      ];
-      wrap.innerHTML = items.join('');
+        ...state.tags.map(t => `<button class="pill ${state.activeFilter === t.id ? 'active' : ''}" onclick="setFilter('${t.id}')"><span class="dot" style="background:${t.color};"></span>${escapeHtml(t.label)}</button>`)
+      ].join('');
     }
 
-    function setFilter(id) {
-      state.activeFilter = id;
-      renderFilterPills();
-      renderClients();
-    }
+    function setFilter(id) { state.activeFilter = id; renderFilterPills(); renderClients(); }
 
     function renderClients() {
       const q = (document.getElementById('crmSearch').value || '').toLowerCase().trim();
       let list = state.clients.filter(c => {
         if (state.activeFilter !== 'todos' && c.tag !== state.activeFilter) return false;
         if (!q) return true;
-        return (c.name || '').toLowerCase().includes(q)
-          || (c.phone || '').includes(q)
-          || (c.note || '').toLowerCase().includes(q);
+        return (c.name || '').toLowerCase().includes(q) || (c.phone || '').includes(q) || (c.note || '').toLowerCase().includes(q);
       });
-
       const weight = { overdue: 0, today: 1, future: 2, none: 3 };
       list.sort((a, b) => {
-        const wa = weight[getReturnStatus(a)];
-        const wb = weight[getReturnStatus(b)];
-        if (wa !== wb) return wa - wb;
-        return (a.returnDate || '9999').localeCompare(b.returnDate || '9999');
+        const wa = weight[getReturnStatus(a)], wb = weight[getReturnStatus(b)];
+        return wa !== wb ? wa - wb : (a.returnDate || '9999').localeCompare(b.returnDate || '9999');
       });
-
       document.getElementById('crmCount').textContent = list.length;
       const box = document.getElementById('crmList');
-      if (!list.length) {
-        box.innerHTML = '<div class="card muted-sm" style="text-align:center;">Nenhum cliente encontrado.</div>';
-        return;
-      }
-
+      if (!list.length) { box.innerHTML = '<div class="card muted-sm" style="text-align:center;">Nenhum cliente encontrado.</div>'; return; }
       box.innerHTML = list.map(c => {
         const st = getReturnStatus(c);
-        const retHtml = c.returnDate
-          ? `<div class="client-return ${st === 'overdue' ? 'late' : (st === 'today' ? 'today' : '')}">
-              📅 Retorno: ${formatDateBR(c.returnDate)} ${c.returnTime ? 'às ' + c.returnTime : ''}
-              ${st === 'overdue' ? ' (Atrasado!)' : (st === 'today' ? ' (Hoje)' : '')}
-             </div>`
-          : '';
+        const retHtml = c.returnDate ? `<div class="client-return ${st === 'overdue' ? 'late' : (st === 'today' ? 'today' : '')}">📅 Retorno: ${formatDateBR(c.returnDate)} ${c.returnTime ? 'às ' + c.returnTime : ''} ${st === 'overdue' ? ' (Atrasado!)' : (st === 'today' ? ' (Hoje)' : '')}</div>` : '';
         return `
           <div class="client-card ${st === 'overdue' ? 'overdue' : ''}">
             <div class="client-head">
-              <div>
-                <div class="client-name">${escapeHtml(c.name)}</div>
-                <div class="client-phone">${formatPhoneDisplay(c.phone)}</div>
-              </div>
+              <div><div class="client-name">${escapeHtml(c.name)}</div><div class="client-phone">${formatPhoneDisplay(c.phone)}</div></div>
               ${renderTagBadgeHtml(c.tag)}
             </div>
             ${retHtml}
@@ -1620,10 +1268,8 @@
     function callClientFromCRM(id) {
       const c = state.clients.find(x => x.id === id);
       if (!c) return;
-      c.lastContact = todayISO();
-      saveState();
-      const msg = buildMessage(state.templates[0], c.name);
-      openWhatsApp(c.phone, msg);
+      c.lastContact = todayISO(); saveState();
+      openWhatsApp(c.phone, '');
     }
 
     function openClientModal(id = null) {
@@ -1645,18 +1291,12 @@
       const id = document.getElementById('editClientId').value;
       const name = document.getElementById('cName').value.trim();
       const phone = cleanPhone(document.getElementById('cPhone').value);
-      if (!name || !phone) {
-        showToast('Preencha nome e WhatsApp.');
-        return;
-      }
+      if (!name || !phone) { showToast('Preencha nome e WhatsApp.'); return; }
       const data = {
-        name,
-        phone,
-        tag: document.getElementById('cTag').value,
+        name, phone, tag: document.getElementById('cTag').value,
         returnDate: document.getElementById('cReturnDate').value,
         returnTime: document.getElementById('cReturnTime').value,
-        note: document.getElementById('cNote').value.trim(),
-        lastContact: todayISO()
+        note: document.getElementById('cNote').value.trim(), lastContact: todayISO()
       };
       if (id) {
         const idx = state.clients.findIndex(x => x.id === id);
@@ -1664,281 +1304,36 @@
       } else {
         state.clients.unshift({ id: 'c_' + Date.now(), ...data });
       }
-      saveState();
-      closeModal('clientModal');
-      renderClients();
-      updateReturnsIndicators();
+      saveState(); closeModal('clientModal'); renderClients(); updateReturnsIndicators();
       showToast('Cliente salvo!');
     }
 
     function deleteCurrentClient() {
       const id = document.getElementById('editClientId').value;
       state.clients = state.clients.filter(x => x.id !== id);
-      state.selectedQueueIds = state.selectedQueueIds.filter(x => x !== id);
-      saveState();
-      closeModal('clientModal');
-      renderClients();
-      updateReturnsIndicators();
+      saveState(); closeModal('clientModal'); renderClients(); updateReturnsIndicators();
       showToast('Cliente removido.');
     }
 
-    function closeModal(id) {
-      document.getElementById(id).classList.remove('open');
-    }
-
-    // --- Queue ---
-    function getEligibleQueueClients() {
-      const filter = document.getElementById('queueTagFilter').value || 'todos';
-      return state.clients.filter(c => {
-        if (isClientBlocked(c)) return false;
-        if (filter !== 'todos' && c.tag !== filter) return false;
-        return true;
-      });
-    }
-
-    function renderQueueSelection() {
-      const list = getEligibleQueueClients();
-      const box = document.getElementById('queueContactsList');
-      if (!list.length) {
-        box.innerHTML = '<div class="muted-sm" style="text-align:center;padding:12px;">Nenhum contato elegível nesta etiqueta.</div>';
-      } else {
-        box.innerHTML = list.map(c => {
-          const checked = state.selectedQueueIds.includes(c.id);
-          return `
-            <label class="queue-item" style="margin:0 0 8px;">
-              <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleQueueItem('${c.id}', this)" />
-              <div style="flex:1;min-width:0;">
-                <div style="font-size:13.5px;font-weight:700;color:var(--text);">${escapeHtml(c.name)}</div>
-                <div class="muted-sm">${formatPhoneDisplay(c.phone)}</div>
-              </div>
-              ${renderTagBadgeHtml(c.tag)}
-            </label>
-          `;
-        }).join('');
-      }
-      document.getElementById('selectedCount').textContent = `${state.selectedQueueIds.length} / ${getQueueLimit()}`;
-    }
-
-    function toggleQueueItem(id, checkbox) {
-      const limit = getQueueLimit();
-      if (checkbox.checked) {
-        if (state.selectedQueueIds.length >= limit) {
-          checkbox.checked = false;
-          if (!state.isPro) {
-            openProModal('Fila acima de 5 contatos (até 30 no Pro)');
-          } else {
-            showToast(`Limite máximo de ${limit} contatos por fila.`);
-          }
-          return;
-        }
-        if (!state.selectedQueueIds.includes(id)) state.selectedQueueIds.push(id);
-      } else {
-        state.selectedQueueIds = state.selectedQueueIds.filter(x => x !== id);
-      }
-      document.getElementById('selectedCount').textContent = `${state.selectedQueueIds.length} / ${limit}`;
-    }
-
-    function selectMaxAllowed() {
-      const limit = getQueueLimit();
-      const eligible = getEligibleQueueClients();
-      state.selectedQueueIds = eligible.slice(0, limit).map(c => c.id);
-      renderQueueSelection();
-    }
-
-    function clearQueueSelection() {
-      state.selectedQueueIds = [];
-      renderQueueSelection();
-    }
-
-    function startQueue() {
-      const selected = state.selectedQueueIds
-        .map(id => state.clients.find(c => c.id === id))
-        .filter(Boolean);
-      if (!selected.length) {
-        showToast('Selecione pelo menos 1 contato.');
-        return;
-      }
-      queueRuntime = {
-        active: true,
-        list: selected,
-        index: 0,
-        waiting: false,
-        timerId: null,
-        remaining: 0,
-        totalWait: 1
-      };
-      document.getElementById('activeQueueCard').classList.remove('hidden');
-      renderActiveQueueStep();
-      document.getElementById('activeQueueCard').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function renderActiveQueueStep() {
-      const current = queueRuntime.list[queueRuntime.index];
-      document.getElementById('queueStepText').textContent = `${queueRuntime.index + 1} / ${queueRuntime.list.length}`;
-      document.getElementById('queueCurrentInfo').textContent = current.name;
-      document.getElementById('queueCurrentPhone').textContent = formatPhoneDisplay(current.phone);
-      document.getElementById('timerBox').classList.toggle('hidden', !queueRuntime.waiting);
-      document.getElementById('btnOpenWaQueue').disabled = queueRuntime.waiting;
-      document.getElementById('btnNextQueue').disabled = queueRuntime.waiting;
-    }
-
-    function openCurrentInWa() {
-      const current = queueRuntime.list[queueRuntime.index];
-      const msg = buildMessage(document.getElementById('queueMsg').value, current.name);
-      openWhatsApp(current.phone, msg);
-    }
-
-    function markSentAndNext() {
-      const current = queueRuntime.list[queueRuntime.index];
-      if (current) {
-        current.lastContact = todayISO();
-        saveState();
-      }
-      if (queueRuntime.index >= queueRuntime.list.length - 1) {
-        stopQueue();
-        playBeep();
-        showToast('🎉 Fila finalizada com sucesso!');
-        return;
-      }
-      queueRuntime.index++;
-      const min = Math.max(5, parseInt(document.getElementById('delayMin').value, 10) || 15);
-      const max = Math.max(min, parseInt(document.getElementById('delayMax').value, 10) || 40);
-      const wait = Math.floor(Math.random() * (max - min + 1)) + min;
-
-      queueRuntime.waiting = true;
-      queueRuntime.totalWait = wait;
-      queueRuntime.remaining = wait;
-      renderActiveQueueStep();
-      updateTimerDisplay();
-
-      clearInterval(queueRuntime.timerId);
-      queueRuntime.timerId = setInterval(() => {
-        queueRuntime.remaining--;
-        updateTimerDisplay();
-        if (queueRuntime.remaining <= 0) {
-          skipTimer();
-          playBeep();
-          showToast('✅ Próximo contato liberado!');
-        }
-      }, 1000);
-    }
-
-    function updateTimerDisplay() {
-      document.getElementById('timerSeconds').textContent = `${queueRuntime.remaining}s`;
-      const pct = ((queueRuntime.totalWait - queueRuntime.remaining) / queueRuntime.totalWait) * 100;
-      document.getElementById('timerBar').style.width = `${Math.min(100, Math.max(0, pct))}%`;
-    }
-
-    function skipTimer() {
-      clearInterval(queueRuntime.timerId);
-      queueRuntime.waiting = false;
-      renderActiveQueueStep();
-    }
-
-    function stopQueue() {
-      clearInterval(queueRuntime.timerId);
-      queueRuntime.active = false;
-      document.getElementById('activeQueueCard').classList.add('hidden');
-    }
-
-    // --- Excel Import & Export (PRO) ---
-    function handleImportExcel(ev) {
-      if (!state.isPro) {
-        openProModal('Importar planilha Excel/CSV');
-        return;
-      }
-      const file = ev.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          const data = new Uint8Array(e.target.result);
-          const wb = XLSX.read(data, { type: 'array' });
-          const sheet = wb.Sheets[wb.SheetNames[0]];
-          const rows = XLSX.utils.sheet_to_json(sheet, { defval: '' });
-
-          let importedIds = [];
-          let added = 0;
-          const defaultTagId = state.tags[0]?.id || 'novo';
-          rows.forEach(r => {
-            const keys = Object.keys(r);
-            const nameKey = keys.find(k => /nome|name|cliente/i.test(k)) || keys[0];
-            const phoneKey = keys.find(k => /tel|whats|cel|fone|phone|num/i.test(k)) || keys[1];
-            const name = String(r[nameKey] || '').trim() || 'Cliente';
-            const phone = cleanPhone(r[phoneKey]);
-            if (!phone) return;
-
-            let existing = state.clients.find(c => cleanPhone(c.phone) === phone);
-            if (!existing) {
-              existing = {
-                id: 'imp_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
-                name,
-                phone,
-                tag: defaultTagId,
-                note: 'Importado via planilha',
-                returnDate: '',
-                returnTime: '',
-                lastContact: ''
-              };
-              state.clients.unshift(existing);
-              added++;
-            }
-            importedIds.push(existing.id);
-          });
-
-          saveState();
-          renderClients();
-          if (document.getElementById('importSendToQueue').checked && importedIds.length) {
-            state.selectedQueueIds = importedIds.slice(0, 30);
-            switchTab('fila');
-            showToast(`✅ ${added} novos contatos importados e ${state.selectedQueueIds.length} prontos na Fila!`);
-          } else {
-            showToast(`✅ ${added} novos contatos importados para o CRM!`);
-          }
-        } catch (err) {
-          showToast('Erro ao ler a planilha. Use .xlsx ou .csv.');
-        }
-        ev.target.value = '';
-      };
-      reader.readAsArrayBuffer(file);
-    }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
 
     function exportExcelForPC() {
-      if (!state.isPro) {
-        openProModal('Exportar Excel para o DisparaPro PC');
-        return;
-      }
+      if (!state.isPro) { openProModal('Exportar Excel para o DisparaPro PC'); return; }
       const filter = document.getElementById('exportTagFilter').value || 'todos';
-      const list = state.clients.filter(c => {
-        if (isClientBlocked(c)) return false;
-        if (filter !== 'todos' && c.tag !== filter) return false;
-        return true;
-      });
-      if (!list.length) {
-        showToast('Nenhum contato para exportar nesse filtro.');
-        return;
-      }
+      const list = state.clients.filter(c => !isClientBlocked(c) && (filter === 'todos' || c.tag === filter));
+      if (!list.length) { showToast('Nenhum contato para exportar nesse filtro.'); return; }
       const rows = list.map(c => ({
-        Nome: c.name,
-        Telefone: cleanPhone(c.phone),
-        Etiqueta: getTagObj(c.tag).label,
-        Anotacao: c.note || '',
-        Retorno: c.returnDate ? `${formatDateBR(c.returnDate)} ${c.returnTime || ''}`.trim() : ''
+        Nome: c.name, Telefone: cleanPhone(c.phone), Etiqueta: getTagObj(c.tag).label,
+        Anotacao: c.note || '', Retorno: c.returnDate ? `${formatDateBR(c.returnDate)} ${c.returnTime || ''}`.trim() : ''
       }));
-      const ws = XLSX.utils.json_to_sheet(rows);
       const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, 'Contatos');
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(rows), 'Contatos');
       XLSX.writeFile(wb, 'contatos_disparapro.xlsx');
       showToast(`📊 Planilha baixada com ${list.length} contato(s)!`);
     }
 
     function exportBackupJson() {
-      const payload = {
-        tags: state.tags,
-        clients: state.clients,
-        templates: state.templates
-      };
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const blob = new Blob([JSON.stringify({ tags: state.tags, clients: state.clients }, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = `backup_disparapro_${todayISO()}.json`;
@@ -1953,31 +1348,22 @@
       reader.onload = (e) => {
         try {
           const data = JSON.parse(e.target.result);
-          if (Array.isArray(data)) {
-            state.clients = data;
-          } else if (data && Array.isArray(data.clients)) {
+          if (Array.isArray(data)) state.clients = data;
+          else if (data && Array.isArray(data.clients)) {
             state.clients = data.clients;
             if (Array.isArray(data.tags) && data.tags.length) state.tags = data.tags;
-            if (Array.isArray(data.templates) && data.templates.length === 3) state.templates = data.templates;
-          } else {
-            throw new Error();
-          }
-          saveState();
-          refreshAllTagViews();
+          } else throw new Error();
+          saveState(); refreshAllTagViews();
           showToast(`✅ ${state.clients.length} contato(s) restaurados!`);
-        } catch (err) {
-          showToast('Arquivo de backup inválido.');
-        }
+        } catch (err) { showToast('Arquivo de backup inválido.'); }
         ev.target.value = '';
       };
       reader.readAsText(file);
     }
 
-    // --- Real-time minute check for Pro return alerts ---
     function checkDueAlertsTick() {
       if (!state.isPro) return;
-      const today = todayISO();
-      const now = nowHM();
+      const today = todayISO(), now = nowHM();
       state.clients.forEach(c => {
         if (isClientBlocked(c)) return;
         if (c.returnDate === today && c.returnTime === now && !state.notifiedIds[c.id + '_' + now]) {
@@ -1990,21 +1376,17 @@
       });
     }
 
-    // --- Populate Dynamic Selects ---
     function populateSelects() {
-      const prevQueue = document.getElementById('queueTagFilter').value || 'todos';
+      const prevQuick = document.getElementById('quickTag').value;
       const prevExport = document.getElementById('exportTagFilter').value || 'todos';
-
       const tagOptions = state.tags.map(t => `<option value="${t.id}">${escapeHtml(t.label)}</option>`).join('');
       const filterOptions = `<option value="todos">Todas as etiquetas (exceto bloqueadas)</option>` +
         state.tags.filter(t => !t.blockSend).map(t => `<option value="${t.id}">${escapeHtml(t.label)}</option>`).join('');
-
+      document.getElementById('quickTag').innerHTML = tagOptions;
       document.getElementById('cTag').innerHTML = tagOptions;
-      document.getElementById('queueTagFilter').innerHTML = filterOptions;
       document.getElementById('exportTagFilter').innerHTML = filterOptions;
-
-      if ([...document.getElementById('queueTagFilter').options].some(o => o.value === prevQueue)) {
-        document.getElementById('queueTagFilter').value = prevQueue;
+      if (prevQuick && [...document.getElementById('quickTag').options].some(o => o.value === prevQuick)) {
+        document.getElementById('quickTag').value = prevQuick;
       }
       if ([...document.getElementById('exportTagFilter').options].some(o => o.value === prevExport)) {
         document.getElementById('exportTagFilter').value = prevExport;
@@ -2014,21 +1396,11 @@
     function init() {
       loadState();
       populateSelects();
-      document.getElementById('tpl0').value = state.templates[0];
-      document.getElementById('tpl1').value = state.templates[1];
-      document.getElementById('tpl2').value = state.templates[2];
-      document.getElementById('quickMsg').value = state.templates[0];
-      document.getElementById('queueMsg').value = state.templates[0];
-
       renderFilterPills();
       renderClients();
       syncPlanUI();
-
       setInterval(checkDueAlertsTick, 30000);
-
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
-      }
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
 
     init();
